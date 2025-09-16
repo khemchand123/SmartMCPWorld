@@ -1,0 +1,17 @@
+{
+  "name": "mastra-mcp-http-demo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@mastra/core": "^0.16.3",
+    "@mastra/openai": "^1.0.1-alpha.48",
+    "express": "^5.1.0"
+  }
+}
